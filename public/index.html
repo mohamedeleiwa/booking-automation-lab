@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Booking Automation Lab — Mohamed Eleiwa</title>
+<meta name="description" content="A working reservation API and automation workflow demo with validation, webhook events, confirmation, reminder and CRM steps.">
+<meta property="og:title" content="Booking Automation Lab">
+<meta property="og:description" content="Reservation form to API to webhook automation, built with dependency-free Node.js.">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<main>
+  <p class="eyebrow">Frontend · API · Automation</p>
+  <h1>Booking Automation Lab</h1>
+  <p class="lead">A reservation request is validated by a real Node.js API, converted into automation events, and optionally forwarded to an n8n or Make webhook.</p>
+  <form id="form">
+    <label>Name <input name="name" required autocomplete="name" value="Mo Test"></label>
+    <label>Email <input name="email" type="email" required autocomplete="email" value="mo@example.com"></label>
+    <label>Date <input name="date" type="date" required></label>
+    <label>Time <select name="time"><option>18:00</option><option selected>19:30</option><option>21:00</option></select></label>
+    <label>Guests <input name="guests" type="number" min="1" max="8" value="2" required></label>
+    <label>Seating <select name="seating"><option value="table">Table</option><option value="counter" selected>Counter (max. 2)</option></select></label>
+    <label class="wide">Note <textarea name="note" rows="3" placeholder="Allergies or occasion"></textarea></label>
+    <button>Send reservation request</button>
+  </form>
+  <section aria-live="polite"><h2>Automation result</h2><pre id="result">Submit the form to see the API response and generated events.</pre></section>
+  <p class="note">On GitHub Pages this page runs in clearly labelled demo mode because Pages cannot run the Node API. Clone the repository and run <code>npm start</code> for the real local API and webhook forwarding.</p>
+</main>
+<script src="app.js"></script>
+</body>
+</html>
