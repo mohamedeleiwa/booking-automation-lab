@@ -1,5 +1,8 @@
 # Booking Automation Lab
 
+
+[![Quality checks](https://github.com/mohamedeleiwa/booking-automation-lab/actions/workflows/quality.yml/badge.svg)](https://github.com/mohamedeleiwa/booking-automation-lab/actions/workflows/quality.yml)
+
 A working reservation-to-automation project by [Mohamed Eleiwa](https://github.com/mohamedeleiwa): a browser form sends a request to a dependency-free Node.js API, the API enforces real booking rules, creates automation events, and can forward them to an n8n, Make or custom webhook.
 
 [Live frontend demo](https://mohamedeleiwa.github.io/booking-automation-lab/) · [Portfolio](https://mohamedeleiwa.github.io/portfolio/)
